@@ -1,0 +1,21 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+backend/dlib-build.log
+
+# Uploaded student photos
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Environment files (keep the examples)
+backend/.env
+frontend/.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+frontend/tsconfig.tsbuildinfo

@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+uploads/
+.env
+dlib-build.log
+build-dlib.sh
+.DS_Store
